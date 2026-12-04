@@ -1,6 +1,6 @@
 # Koma ー駒ー
 
-Gestor de íconos de escritorio transparente y ultraligero escrito en C (GTK3 + Cairo) para X11, diseñado para trabajar en conjunto con [Haikei](https://github.com) y [Keshiki](https://github.com/Konqi0139/Keshiki).
+Gestor de íconos de escritorio transparente y ultraligero escrito en C (GTK3 + Cairo) para X11, diseñado para trabajar en conjunto con [Haikei](https://github.com) y [Keshiki](https://github.com).
 
 ## Características 🔥
 
@@ -34,6 +34,32 @@ sudo make install
 ```
 
 También puedes generar un paquete `.deb` listo para instalar ejecutando `./build-deb.sh`.
+
+## Uso y Opciones CLI
+
+```bash
+koma [OPCIONES]
+```
+
+| Opción | Argumento | Descripción |
+| :--- | :--- | :--- |
+| `-h`, `--help` | — | Muestra la ayuda y las opciones disponibles |
+| `-v`, `--version` | — | Muestra la versión de Koma y sale |
+| `-d`, `--dir` | `RUTA` | Especifica el directorio a mostrar (por defecto: `~/Escritorio`) |
+| `--title` | `TITULO` | Define el título de la ventana X11 (por defecto: `Koma`) |
+| `--class` | `CLASE` | Define la propiedad `WM_CLASS` de la ventana X11 |
+
+### Ejemplos
+```bash
+# Iniciar con los valores por defecto (~/Escritorio)
+koma
+
+# Mostrar una carpeta personalizada en el escritorio
+koma -d ~/Directorio
+
+# Definir título y clase X11 personalizados
+koma --title "koma" --class "KomaDesktop"
+```
 
 ## Integración con Keshiki
 
