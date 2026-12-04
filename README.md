@@ -1,6 +1,6 @@
 # Koma ー駒ー
 
-Gestor de íconos de escritorio transparente y ultraligero escrito en C (GTK3 + Cairo) para X11, diseñado para trabajar en conjunto con [Haikei](https://github.com/Konqi0139/Keshiki) y [Keshiki](https://github.com/Konqi0139/haikei).
+Gestor de íconos de escritorio transparente y ultraligero escrito en C (GTK3 + Cairo) para X11, diseñado para trabajar en conjunto con [Haikei](https://github.com/Konqi0139/haikei) y [Keshiki](https://github.com/Konqi0139/Keshiki).
 
 ## Características 🔥
 
