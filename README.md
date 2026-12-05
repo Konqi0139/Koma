@@ -27,7 +27,7 @@ Para Debian / Ubuntu / Linux Mint:
 sudo apt install build-essential libgtk-3-dev
 
 # 2. Clonar y compilar
-git clone https://github.com
+git clone https://github.com/Konqi0139/Koma.git
 cd Koma
 make
 sudo make install
